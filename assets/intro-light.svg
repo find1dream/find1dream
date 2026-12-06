@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="128" viewBox="0 0 600 128" role="img" aria-label="Robotics engineer based in Tokyo, Japan. I specialize in robot system architecture, motion planning and control, and embedded AI.">
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+    <text x="300" y="34" font-size="26" font-weight="700" letter-spacing="0.2" fill="#1f2328">Robotics engineer based in Tokyo, Japan.</text>
+    <text x="300" y="80" font-size="19" fill="#424a53">I specialize in <tspan font-weight="600" fill="#0969da">robot system architecture</tspan>,</text>
+    <text x="300" y="110" font-size="19" fill="#424a53"><tspan font-weight="600" fill="#0969da">motion planning and control</tspan>, and <tspan font-weight="600" fill="#0969da">embedded AI</tspan>.</text>
+  </g>
+</svg>

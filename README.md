@@ -5,8 +5,11 @@
 </p>
 
 <p align="center">
-  Robotics engineer based in Tokyo, Japan.<br>
-  I specialize in robot system architecture, motion planning and control, and embedded AI.
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/intro-light.svg">
+    <img src="assets/intro-dark.svg" width="600" alt="Robotics engineer based in Tokyo, Japan. I specialize in robot system architecture, motion planning and control, and embedded AI.">
+  </picture>
 </p>
 
 <h2 align="center">Skills</h2>
