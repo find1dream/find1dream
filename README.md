@@ -21,5 +21,5 @@
 <h2 align="center">GitHub Stats ⚡</h2>
 
 <p align="center">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=find1dream&theme=tokyonight&hide_border=true" />
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=find1dream&theme=tokyonight&hide_border=true&mode=daily" />
 </p>
