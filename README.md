@@ -15,7 +15,7 @@
 <h2 align="center">Skills</h2>
 
 <p align="center">
-  <img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=8&i=rust,cpp,c,python,ts,js,bash,ros,opencv,pytorch,tensorflow,sklearn,arduino,raspberrypi,linux,ubuntu,nix,docker,githubactions,aws,git,github,cmake,vim" />
+  <img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=8&i=rust,cpp,c,python,ts,bash,ros,opencv,pytorch,raspberrypi,linux,ubuntu,nix,docker,git,cmake,vim" />
 </p>
 
 <h2 align="center">GitHub Stats ⚡</h2>
